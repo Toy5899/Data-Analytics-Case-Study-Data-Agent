@@ -1,4 +1,4 @@
-# # 📊 RETAIL DATA ANALYTICS & AI DATA AGENT
+# # 📊 RETAIL DATA ANALYTICS & DATA AGENT
 
 <p align="center">
   <img src="https://img.shields.io/badge/DATABRICKS-Data%20Analytics-EA6B24?style=for-the-badge&logo=databricks&logoColor=white" />
